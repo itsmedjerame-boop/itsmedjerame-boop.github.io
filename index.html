@@ -143,7 +143,7 @@
     .section-header {
       border-left: 5px solid var(--accent);
       padding-left: 16px;
-      margin-bottom: 32px;
+      margin-bottom: 24px;
     }
 
     .section-header h2 {
@@ -154,6 +154,42 @@
     .section-header p {
       color: #64748b;
       margin-top: 4px;
+    }
+
+    /* PDF Viewer Section */
+    .pdf-section {
+      margin-bottom: 64px;
+    }
+
+    .pdf-wrapper {
+      background: #fff;
+      border-radius: 12px;
+      padding: 16px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 12px rgba(15, 27, 43, 0.06);
+    }
+
+    .pdf-frame {
+      width: 100%;
+      height: 680px;
+      border: none;
+      border-radius: 8px;
+      background: #0f1b2b;
+    }
+
+    .pdf-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+      padding: 0 4px;
+    }
+
+    .pdf-note {
+      font-size: 0.88rem;
+      color: #64748b;
     }
 
     .filters {
@@ -277,6 +313,7 @@
 
     @media (max-width: 600px) {
       h1 { font-size: 2rem; }
+      .pdf-frame { height: 480px; }
     }
   </style>
 </head>
@@ -289,7 +326,8 @@
         <h1>Djerame Mandap (DJ)</h1>
         <p class="subtitle">Meta Ads Specialist for Shopify Brands &mdash; Scaling profitable customer acquisition with data-backed media buying.</p>
         <div class="contact-bar">
-          <a href="mailto:djeramemandap1981@gmail.com" class="btn btn-primary">Email: djeramemandap1981@gmail.com</a>
+          <a href="#proof-deck" class="btn btn-primary">View Ads Manager Screenshots</a>
+          <a href="mailto:djeramemandap1981@gmail.com" class="btn btn-outline">Email: djeramemandap1981@gmail.com</a>
           <a href="https://wa.me" target="_blank" class="btn btn-outline">WhatsApp: +63 994 585 7207</a>
         </div>
       </div>
@@ -318,51 +356,42 @@
   </section>
 
   <main class="container">
-    <div class="section-header">
-      <h2>Meta Ads Case Studies</h2>
-      <p>Twelve real-world scenarios: results, media buying decisions, and proof from Ads Manager (account names withheld).</p>
-    </div>
 
-    <div class="filters">
-      <button class="filter-btn active" onclick="filterCards('all', this)">All 12 Studies</button>
-      <button class="filter-btn" onclick="filterCards('scaling', this)">Scaling &amp; Revenue</button>
-      <button class="filter-btn" onclick="filterCards('audience', this)">Audience &amp; Targeting</button>
-      <button class="filter-btn" onclick="filterCards('rules', this)">Ad Cut &amp; Testing Rules</button>
-    </div>
-
-    <div class="grid" id="case-grid">
-
-      <article class="card" data-category="scaling">
-        <div>
-          <div class="card-top">
-            <span class="case-tag">Case Study 01</span>
-            <span class="metric-pill">17.26 Frequency</span>
-          </div>
-          <h3>Why a Meta Account Stopped Scaling</h3>
-          <p>Raising budgets failed to lift revenue and caused ROAS to drop. Auditing Ads Manager revealed a 30-day account frequency of 17.26—meaning extra budget was just buying repeat impressions from the same warm audience.</p>
+    <section id="proof-deck" class="pdf-section">
+      <div class="section-header">
+        <h2>Verified Ads Manager Proof Deck</h2>
+        <p>Scroll through the full 35-page deck below to inspect the live Ads Manager screenshots, campaign structures, and breakdowns.</p>
+      </div>
+      <div class="pdf-wrapper">
+        <iframe src="case-studies.pdf.pdf" class="pdf-frame" title="Djerame Mandap Meta Ads Case Studies PDF"></iframe>
+        <div class="pdf-actions">
+          <span class="pdf-note">On mobile or prefer full screen? Open the PDF directly in a new tab.</span>
+          <a href="case-studies.pdf.pdf" target="_blank" class="btn btn-primary">Open Full PDF in New Tab &rarr;</a>
         </div>
-        <div class="takeaway"><strong>Decision:</strong> Roll back spend and introduce top-of-funnel brand introduction ads before retesting budget increases.</div>
-      </article>
+      </div>
+    </section>
 
-      <article class="card" data-category="scaling">
-        <div>
-          <div class="card-top">
-            <span class="case-tag">Case Study 02</span>
-            <span class="metric-pill">+49% Sales | 2.98 ROAS</span>
-          </div>
-          <h3>Same Ad Spend, 49% More Revenue in 30 Days</h3>
-          <p>Took over a brand stuck at £59,484 sales (2.01 ROAS) with a weekly frequency of 6. Restructured to one campaign per product, launched 30 fresh ads, and added a bid-cap campaign for high-efficiency days.</p>
-        </div>
-        <div class="takeaway"><strong>Result:</strong> Sales jumped to £88,865 (+49.39%) and ROAS hit 2.98 while keeping ad spend virtually flat (£29.8K).</div>
-      </article>
+    <section>
+      <div class="section-header">
+        <h2>Quick Case Study Summaries</h2>
+        <p>Filter all twelve real-world media buying scenarios by category.</p>
+      </div>
 
-      <article class="card" data-category="scaling">
-        <div>
-          <div class="card-top">
-            <span class="case-tag">Case Study 03</span>
-            <span class="metric-pill">$9K Spend &rarr; $29K Rev</span>
+      <div class="filters">
+        <button class="filter-btn active" onclick="filterCards('all', this)">All 12 Studies</button>
+        <button class="filter-btn" onclick="filterCards('scaling', this)">Scaling &amp; Revenue</button>
+        <button class="filter-btn" onclick="filterCards('audience', this)">Audience &amp; Targeting</button>
+        <button class="filter-btn" onclick="filterCards('rules', this)">Ad Cut &amp; Testing Rules</button>
+      </div>
+
+      <div class="grid" id="case-grid">
+
+        <article class="card" data-category="scaling">
+          <div>
+            <div class="card-top">
+              <span class="case-tag">Case Study 01</span>
+              <span class="metric-pill">17.26 Frequency</span>
+            </div>
+            <h3>Why a Meta Account Stopped Scaling</h3>
+            <p>Raising budgets failed to lift revenue and caused ROAS to drop. Auditing Ads Manager revealed a 30-day account frequency of 17.26—meaning extra budget was just buying repeat impressions from the same warm audience.</p>
           </div>
-          <h3>Static Ads Only: $29K Revenue in a Single Day</h3>
-          <p>Avoided expensive AI video production by deploying native-looking static ads paired with 2,000–5,000+ word story-driven primary text run from theme pages.</p>
-        </div>
-        <div class="takeaway"><strong>Result:</strong> Generated $28,971.20 from $9,053.63 spend (3.20x account-level ROAS) while keeping frequency under 1.5.</div>
