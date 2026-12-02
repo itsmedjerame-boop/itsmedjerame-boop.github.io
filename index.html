@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Djerame Mandap (DJ) | Meta Ads Specialist for Shopify Brands</title>
+  <style>
+    :root {
+      --bg-dark: #0f1b2b;
+      --bg-card: #162436;
+      --bg-light: #f4f6f9;
+      --accent: #18a558;
+      --accent-hover: #138a49;
+      --text-light: #ffffff;
+      --text-muted: #94a3b8;
+      --text-dark: #1e293b;
+      --border: #25364d;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    /* Hero Section */
+    header {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      padding: 70px 20px;
+      border-bottom: 5px solid var(--accent);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .hero-content {
+      border-left: 6px solid var(--accent);
+      padding-left: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(24, 165, 88, 0.15);
+      color: #4ade80;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      line-height: 1.15;
+      margin-bottom: 12px;
+      font-weight: 800;
+    }
+
+    .subtitle {
+      font-size: 1.25rem;
+      color: #cbd5e1;
+      margin-bottom: 24px;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.2s;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-outline {
+      border: 1px solid #475569;
+      color: #fff;
+      background: rgba(255,255,255,0.04);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      background: rgba(24, 165, 88, 0.1);
+    }
+
+    /* Key Highlights Strip */
+    .stats-strip {
+      background: var(--bg-card);
+      color: #fff;
+      padding: 32px 20px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .stat-box {
+      background: var(--bg-dark);
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .stat-number {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: #4ade80;
+    }
+
+    .stat-label {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* Main Section */
+    main {
+      padding: 60px 20px;
+    }
+
+    .section-header {
+      border-left: 5px solid var(--accent);
+      padding-left: 16px;
+      margin-bottom: 32px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--bg-dark);
+    }
+
+    .section-header p {
+      color: #64748b;
+      margin-top: 4px;
+    }
+
+    /* Filter Buttons */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .filter-btn {
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      color: var(--text-dark);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--bg-dark);
+      color: #fff;
+      border-color: var(--bg-dark);
+    }
+
+    /* Case Study Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 12px rgba(15, 27, 43, 0.06);
+      border: 1px solid #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .case-tag {
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .metric-pill {
+      background: var(--bg-dark);
+      color: #4ade80;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      color: var(--bg-dark);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: #475569;
+      margin-bottom: 16px;
+    }
+
+    .takeaway {
+      background: #f8fafc;
+      border-left: 3px solid var(--bg-dark);
+      padding: 10px 12px;
+      font-size: 0.86rem;
+      color: #334155;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .takeaway strong {
+      color: var(--bg-dark);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--bg-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 48px 20px;
+      margin-top: 40px;
+    }
+
+    footer h3 {
+      color: #fff;
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    footer p {
+      max-width: 560px;
+      margin: 0 auto 24px;
+      color: var(--text-muted);
+    }
+
+    .copyright {
+      margin-top: 32px;
+      font-size: 0.82rem;
+      color: #64748b;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="hero-content">
+        <span class="badge">PORTFOLIO &bull; ADS MANAGER PROOF</span>
+        <h1>Djerame Mandap (DJ)</h1>
+        <p class="subtitle">Meta Ads Specialist for Shopify Brands &mdash; Scaling profitable customer acquisition with data-backed media buying.</p>
+        <div class="contact-bar">
+          <a href="mailto:djeramemandap1981@gmail.com" class="btn btn-primary">Email: djeramemandap1981@gmail.com</a>
+          <a href="https://wa.me" target="_blank" class="btn btn-outline">WhatsApp: +63 994 585 7207</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="stats-strip">
+    <div class="container stats-grid">
+      <div class="stat-box">
+        <div class="stat-number">+49.39%</div>
+        <div class="stat-label">Sales lift (£59.5K to £88.9K) on identical ad spend</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">3.20x ROAS</div>
+        <div class="stat-label">$28,971 revenue from $9,053 spend in a single day (Statics only)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">6.97x ROAS</div>
+        <div class="stat-label">$8.28 CPA during Black Friday while protecting new customer spend</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">12 Case Studies</div>
+        <div class="stat-label">Verified decisions &amp; screenshots directly from Ads Manager</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="section-header">
+      <h2>Meta Ads Case Studies</h2>
+      <p>Twelve real-world scenarios: results, media buying decisions, and proof from Ads Manager (account names withheld).</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterCards('all', this)">All 12 Studies</button>
+      <button class="filter-btn" onclick="filterCards('scaling', this)">Scaling &amp; Revenue</button>
+      <button class="filter-btn" onclick="filterCards('audience', this)">Audience &amp; Targeting</button>
+      <button class="filter-btn" onclick="filterCards('rules', this)">Ad Cut &amp; Testing Rules</button>
+    </div>
+
+    <div class="grid" id="case-grid">
+
+      <!-- Case Study 1 -->
+      <article class="card" data-category="scaling">
+        <div>
+          <div class="card-top">
+            <span class="case-tag">Case Study 01</span>
+            <span class="metric-pill">17.26 Frequency</span>
+          </div>
+          <h3>Why a Meta Account Stopped Scaling</h3>
+          <p>Raising budgets failed to lift revenue and caused ROAS to drop. Auditing Ads Manager revealed a 30-day account frequency of 17.26—meaning extra budget was just buying repeat impressions from the same warm audience.</p>
+        </div>
+        <div class="takeaway"><strong>Decision:</strong> Roll back spend and introduce top-of-funnel brand introduction ads before retesting budget increases.</div>
+      </article>
+
+      <!-- Case Study 2 -->
+      <article class="card" data-category="scaling">
+        <div>
+          <div class="card-top">
+            <span class="case-tag">Case Study 02</span>
+            <span class="metric-pill">+49% Sales | 2.98 ROAS</span>
+          </div>
+          <h3>Same Ad Spend, 49% More Revenue in 30 Days</h3>
+          <p>Took over a brand stuck at £59,484 sales (2.01 ROAS) with a weekly frequency of 6. Restructured to one campaign per product, launched 30 fresh ads, and added a bid-cap campaign for high-efficiency days.</p>
+        </div>
+        <div class="takeaway"><strong>Result:</strong> Sales jumped to £88,865 (+49.39%) and ROAS hit 2.98 while keeping ad spend virtually flat (£29.8K).</div>
+      </article>
+
+      <!-- Case Study 3 -->
+      <article class="card" data-category="scaling">
+        <div>
+          <div class="card-top">
+            <span class="case-tag">Case Study 03</span>
+            <span class="metric-pill">$9K Spend &rarr; $29K Rev</span>
+          </div>
+          <h3>Static Ads Only: $29K Revenue in a Single Day</h3>
